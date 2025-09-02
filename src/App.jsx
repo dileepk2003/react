@@ -9,6 +9,7 @@ function App() {
   return (
     <>
       <h1>Technical Hub</h1>
+      <h1>Hey new change</h1>
     </>
   )
 }
